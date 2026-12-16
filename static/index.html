@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8d1725">
+  <meta name="description" content="Find something magical this Christmas with Holly & Pine — a joyful festive sale with 1,000 hand-picked gifts.">
+  <title>Holly & Pine — The Christmas Edit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/store.css">
+</head>
+<body>
+  <div class="announcement"><span>✦</span> THE MOST WONDERFUL SALE OF THE YEAR <span class="announcement-divider">·</span> Free festive delivery over ₹2,999 <span>✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Holly and Pine home"><span class="brand-mark">✳</span><span>holly<span class="brand-amp">&</span>pine<small>THE CHRISTMAS EDIT</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="#home">Home</a><a href="#shop">Shop all</a><a href="#shop" data-category-link="Laptops & Computing">Tech gifts</a><a href="#shop" data-category-link="Home & Kitchen Appliances">Home & living</a></nav>
+    <div class="header-actions">
+      <label class="header-search"><span aria-hidden="true">⌕</span><input id="header-search" type="search" placeholder="Find a little magic..." aria-label="Search products"><kbd>⌘ K</kbd></label>
+      <button class="icon-button account-button" id="account-button" aria-label="Your account" title="Your account">♙</button>
+      <button class="cart-trigger" id="cart-open" aria-label="Open shopping bag">♧ <span class="cart-label">Bag</span><b id="cart-count">0</b></button>
+      <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-snow snow-a">✳</div><div class="hero-snow snow-b">✦</div><div class="hero-snow snow-c">❄</div>
+      <div class="hero-copy"><div class="eyebrow light"><span></span> A LITTLE MORE JOY, WRAPPED UP</div><h1>Make their<br>Christmas <em>magic.</em></h1><p>Thoughtful finds, merry prices, and a little sparkle for everyone on your list.</p><div class="hero-buttons"><a class="button button-gold" href="#shop">Shop the Christmas edit <span>→</span></a><a class="hero-link" href="#shop">Explore the sale <span>↗</span></a></div><div class="hero-proof"><div class="avatar-stack"><i>🎁</i><i>🎅</i><i>⭐</i></div><span>Loved by <strong>12,000+</strong> happy gifters</span></div></div>
+      <div class="hero-art" aria-label="Festive gifts and Christmas tree"><div class="art-glow"></div><div class="art-tag">THE<br><b>GIFT</b><br>OF GIVING</div><div class="art-sparkle sparkle-one">✦</div><div class="art-sparkle sparkle-two">✧</div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1100&q=85" alt="Beautifully wrapped Christmas gifts under a tree"></div><div class="sale-sticker"><span>UP TO</span><strong>35%</strong><span>OFF</span></div><div class="hero-caption"><span>❋</span> Wrap up something wonderful</div></div>
+      <div class="hero-bottom"><span>✧ CURATED FOR THE COSIEST SEASON ✧</span><span>01 — 04</span></div>
+    </section>
+
+    <section class="benefits" aria-label="Shopping benefits"><div><span class="benefit-icon">✧</span><p><strong>A gift for every kind</strong><small>Little joys, big smiles</small></p></div><i></i><div><span class="benefit-icon">♧</span><p><strong>Wrapped with love</strong><small>Complimentary gift wrap</small></p></div><i></i><div><span class="benefit-icon">↗</span><p><strong>Right on time</strong><small>Festive delivery, guaranteed</small></p></div><i></i><div><span class="benefit-icon">♡</span><p><strong>Shop with a smile</strong><small>Easy, joyful returns</small></p></div></section>
+
+    <section class="category-section"><div class="section-heading"><div><div class="eyebrow"><span></span> THE GIFTING GUIDE</div><h2>A little something <em>for everyone.</em></h2></div><a class="text-link" href="#shop">All categories <span>→</span></a></div><div class="category-grid" id="category-grid"></div></section>
+
+    <section class="deal-banner"><div class="deal-sprig">✳</div><div><span class="deal-kicker">A NORTH POLE NOTE</span><h2>More cheer.<br><em>Less checkout.</em></h2><p>Use code <strong>HOLLYJOY</strong> for an extra little treat at checkout.</p><a href="#shop" class="deal-link">Find your festive favourite <span>→</span></a></div><div class="deal-center"><div class="deal-circle"><span>EXTRA</span><b>10<small>%</small></b><span>OFF</span></div></div><div class="deal-side"><div>✦</div><p>For the ones<br>you love most.</p><span>— HOLLY & PINE</span></div></section>
+
+    <section class="shop-section" id="shop"><div class="shop-heading"><div><div class="eyebrow"><span></span> THE CHRISTMAS EDIT</div><h2>Good things, <em>gathered.</em></h2><p class="shop-subtitle">A thousand thoughtful finds. One very merry place.</p></div><div class="shop-side-note">MADE FOR GIVING <span>✳</span></div></div>
+      <div class="shop-toolbar"><div class="category-tabs" id="category-tabs"><button class="filter-chip selected" data-filter="all">Everything <span id="all-count">1,000</span></button></div><div class="toolbar-right"><label class="shop-search"><span>⌕</span><input id="shop-search" type="search" placeholder="Search the collection..."></label><select id="sort-select" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option><option value="discount">Biggest savings</option></select></div></div>
+      <div class="result-line"><span id="result-count">Finding the good stuff...</span><span class="secure-note">✧ Secure checkout · Free gift wrap</span></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div><div class="load-more-wrap"><button id="load-more" class="load-more">Show me more <span>↓</span></button><p>Good things come to those who browse.</p></div>
+    </section>
+
+    <section class="newsletter"><div class="newsletter-icon">✉</div><div><span class="eyebrow light"><span></span> LETTERS FROM THE NORTH POLE</span><h2>A little joy in your inbox.</h2><p>First dibs on lovely things, merry offers and all the festive feels.</p></div><form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit">Count me in <span>→</span></button></form></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">✳</span><span>holly<span class="brand-amp">&</span>pine<small>THE CHRISTMAS EDIT</small></span></a><p>Make room for a little wonder.</p><div class="footer-bottom"><span>© 2026 Holly & Pine · Made for merry moments</span><span>Made with ✦ and a little Christmas magic</span></div></footer>
+
+  <button class="chat-launcher" id="chat-launcher" aria-label="Chat with the festive shopping assistant"><span class="chat-launcher-icon">✳</span><span class="chat-launcher-text">Ask our gift helper</span><span class="online-dot"></span></button>
+  <section class="chat-widget" id="chat-widget" aria-label="Festive shopping assistant" aria-hidden="true"><div class="chat-head"><div class="chat-avatar">🎄<i></i></div><div><strong>Holly, your gift helper</strong><small><span></span> Here for a little Christmas magic</small></div><button id="chat-close" aria-label="Close chat">×</button></div><div class="chat-messages" id="chat-messages"><div class="chat-date">TODAY, AT THE NORTH POLE</div><div class="message bot-message"><span class="message-avatar">✳</span><div>Hi there! Looking for a gift? Tell me who you're shopping for, your budget, or what they love. 🎁</div></div><div class="quick-prompts"><button>Gifts under ₹5,000</button><button>Top-rated tech</button></div></div><form class="chat-form" id="chat-form"><input id="chat-input" type="text" placeholder="Ask me anything..." autocomplete="off" maxlength="1000" aria-label="Message Holly"><button type="submit" aria-label="Send message">↑</button></form><div class="chat-foot">Powered by your festive AI assistant ✦</div></section>
+
+  <div class="drawer-scrim" id="drawer-scrim"></div><aside class="cart-drawer" id="cart-drawer" aria-label="Your shopping bag" aria-hidden="true"><div class="drawer-head"><div><span class="eyebrow"><span></span> YOUR LITTLE TREASURES</span><h2>Your bag <em id="drawer-count">(0)</em></h2></div><button id="cart-close" aria-label="Close shopping bag">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-empty" id="cart-empty"><span>🎁</span><h3>Your bag is waiting<br>for a little magic.</h3><button id="continue-shopping">Find a gift <span>→</span></button></div><div class="cart-summary" id="cart-summary"><div><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><small>Shipping & any festive discounts are calculated at checkout.</small><button id="checkout-button" class="button button-red">Continue to checkout <span>→</span></button><p>✧ Secure & merry checkout</p></div></aside>
+  <dialog class="checkout-dialog" id="checkout-dialog"><form id="checkout-form"><button class="dialog-close" type="button" id="checkout-close" aria-label="Close checkout">×</button><span class="eyebrow"><span></span> ONE LAST LITTLE THING</span><h2>Where shall we send <em>the magic?</em></h2><p class="checkout-disclaimer">Checkout preview · No payment is processed and no order is submitted to a store.</p><label for="checkout-name">Your name</label><input id="checkout-name" name="name" autocomplete="name" required placeholder="Name on the gift tag"><label for="checkout-email">Email address</label><input id="checkout-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><label for="checkout-address">Delivery address</label><textarea id="checkout-address" name="address" autocomplete="street-address" required rows="3" placeholder="House, street, city and postcode"></textarea><button class="button button-red" type="submit">Complete demo checkout <span>→</span></button></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
